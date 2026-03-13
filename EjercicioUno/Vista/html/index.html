@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Technopets Veterinaria</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+background:#0f766e;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:40px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1576201836106-db1758fd1c97");
+height:350px;
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:35px;
+font-weight:bold;
+}
+
+/* LOGIN */
+
+.login{
+background:white;
+width:320px;
+margin:30px auto;
+padding:25px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.login h2{
+color:#0f766e;
+margin-bottom:15px;
+}
+
+.login input{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.login button{
+width:100%;
+padding:10px;
+background:#14b8a6;
+border:none;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.login button:hover{
+background:#0f766e;
+}
+
+.opciones{
+margin-top:10px;
+}
+
+.opciones a{
+display:block;
+color:#0f766e;
+text-decoration:none;
+margin-top:5px;
+font-size:14px;
+}
+
+.opciones a:hover{
+text-decoration:underline;
+}
+
+/* MENU */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+height:500px;
+}
+
+.card{
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+font-size:22px;
+}
+
+.card a{
+margin-top:15px;
+padding:12px 25px;
+background:#14b8a6;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.consulta{
+background:url("https://images.unsplash.com/photo-1629909613654-28e377c37b09");
+background-size:cover;
+}
+
+.diagnostico{
+background:url("https://images.unsplash.com/photo-1583337130417-3346a1be7dee");
+background-size:cover;
+}
+
+.farmacia{
+background:url("https://images.unsplash.com/photo-1582719478250-c89cae4dc85b");
+background-size:cover;
+}
+
+.cuidado{
+background:url("https://images.unsplash.com/photo-1596495577886-d920f1fb7238");
+background-size:cover;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>TECHNOPETS</h1>
+<p>Clínica Veterinaria Tecnológica</p>
+</header>
+
+<div class="hero">
+Cuidamos a tu mejor amigo
+</div>
+
+<div class="login">
+
+<h2>Iniciar Sesión</h2>
+
+<input type="text" placeholder="Usuario">
+
+<input type="password" placeholder="Contraseña">
+
+<button>Ingresar</button>
+
+<div class="opciones">
+
+<a href="registro.html">Registrar usuario</a>
+
+<a href="recuperar.html">¿Olvidaste tu contraseña?</a>
+
+</div>
+
+</div>
+
+<section class="menu">
+
+<div class="card consulta">
+<h2>Consulta y Medicina Preventiva</h2>
+<a href="CONSULTA_MEDICINA.html">Entrar</a>
+</div>
+
+<div class="card diagnostico">
+<h2>Diagnóstico y Exámenes</h2>
+<a href="diagnostico.html">Entrar</a>
+</div>
+
+<div class="card farmacia">
+<h2>Farmacia y Medicación</h2>
+<a href="farmacia.html">Entrar</a>
+</div>
+
+<div class="card cuidado">
+<h2>Cuidado Especializado</h2>
+<a href="cuidado.html">Entrar</a>
+</div>
+
+</section>
+
+<footer>
+© 2026 Technopets Veterinaria
+</footer>
+
+</body>
+</html>
+

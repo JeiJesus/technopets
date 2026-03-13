@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Farmacia y Medicación - Technopets</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#eef2ff;
+}
+
+/* ENCABEZADO */
+
+header{
+background:#0f766e;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:36px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1580281657527-47c3b1b23c3a");
+height:300px;
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:32px;
+font-weight:bold;
+}
+
+/* TARJETAS DE PRODUCTOS */
+
+.productos{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h2{
+color:#0f766e;
+margin-bottom:10px;
+}
+
+/* TABLA */
+
+.tabla{
+padding:40px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
+
+th,td{
+padding:15px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+th{
+background:#14b8a6;
+color:white;
+}
+
+/* BOTON VOLVER */
+
+.volver{
+display:block;
+width:200px;
+margin:40px auto;
+text-align:center;
+padding:12px;
+background:#0f766e;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.volver:hover{
+background:#134e4a;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Farmacia y Medicación</h1>
+<p>Technopets - Medicamentos seguros para tu mascota</p>
+</header>
+
+<div class="hero">
+Farmacia veterinaria especializada
+</div>
+
+<section class="productos">
+
+<div class="card" onclick="location.href='antibioticos.html'">
+<h2>Antibióticos</h2>
+<p>Medicamentos para tratar infecciones bacterianas en mascotas.</p>
+</div>
+
+<div class="card" onclick="location.href='vitaminas.html'">
+<h2>Vitaminas</h2>
+<p>Suplementos para fortalecer el sistema inmunológico.</p>
+</div>
+
+<div class="card" onclick="location.href='antiparasitarios.html'">
+<h2>Antiparasitarios</h2>
+<p>Tratamientos contra pulgas, garrapatas y parásitos.</p>
+</div>
+
+<div class="card" onclick="location.href='analgesicos.html'">
+<h2>Analgésicos</h2>
+<p>Medicamentos para aliviar el dolor en mascotas.</p>
+</div>
+
+<div class="card" onclick="location.href='shampoo.html'">
+<h2>Shampoo Medicado</h2>
+<p>Productos para el cuidado de la piel y el pelaje.</p>
+</div>
+
+<div class="card" onclick="location.href='suplementos.html'">
+<h2>Suplementos Nutricionales</h2>
+<p>Complementos alimenticios para mejorar la salud.</p>
+</div>
+
+</section>
+
+<section class="tabla">
+
+<table>
+
+<tr>
+<th>Medicamento</th>
+<th>Uso</th>
+<th>Disponibilidad</th>
+</tr>
+
+<tr>
+<td>Amoxicilina</td>
+<td>Infecciones bacterianas</td>
+<td>Disponible</td>
+</tr>
+
+<tr>
+<td>Ivermectina</td>
+<td>Parásitos</td>
+<td>Disponible</td>
+</tr>
+
+<tr>
+<td>Complejo vitamínico</td>
+<td>Refuerzo nutricional</td>
+<td>Disponible</td>
+</tr>
+
+<tr>
+<td>Meloxicam</td>
+<td>Dolor e inflamación</td>
+<td>Disponible</td>
+</tr>
+
+</table>
+
+</section>
+
+<a class="volver" href="index.html">Volver al inicio</a>
+
+<footer>
+© 2026 Technopets Veterinaria
+</footer>
+
+</body>
+</html>
+```

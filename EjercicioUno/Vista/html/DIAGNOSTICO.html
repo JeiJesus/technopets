@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Diagnóstico y Exámenes - Technopets</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f1f5f9;
+}
+
+/* ENCABEZADO */
+
+header{
+background:#0f766e;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:36px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def");
+height:300px;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:32px;
+font-weight:bold;
+}
+
+/* SERVICIOS */
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h2{
+color:#0f766e;
+margin-bottom:10px;
+}
+
+/* TABLA */
+
+.tabla{
+padding:40px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
+
+th,td{
+padding:15px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+th{
+background:#14b8a6;
+color:white;
+}
+
+/* BOTON VOLVER */
+
+.volver{
+display:block;
+width:200px;
+margin:40px auto;
+text-align:center;
+padding:12px;
+background:#0f766e;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.volver:hover{
+background:#134e4a;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Diagnóstico y Exámenes</h1>
+<p>Technopets - Tecnología para la salud de tu mascota</p>
+</header>
+
+<div class="hero">
+Diagnóstico veterinario avanzado
+</div>
+
+<section class="servicios">
+
+<div class="card" onclick="location.href='sangre.html'">
+<h2>Exámenes de Sangre</h2>
+<p>Análisis clínicos para detectar infecciones o enfermedades.</p>
+</div>
+
+<div class="card" onclick="location.href='radiografia.html'">
+<h2>Radiografías</h2>
+<p>Imágenes médicas para identificar fracturas o problemas internos.</p>
+</div>
+
+<div class="card" onclick="location.href='ecografia.html'">
+<h2>Ecografías</h2>
+<p>Evaluación interna segura y precisa para tu mascota.</p>
+</div>
+
+<div class="card" onclick="location.href='laboratorio.html'">
+<h2>Pruebas de Laboratorio</h2>
+<p>Estudios especializados para diagnóstico veterinario.</p>
+</div>
+
+<div class="card" onclick="location.href='parasitarios.html'">
+<h2>Análisis Parasitarios</h2>
+<p>Detección de parásitos internos y externos.</p>
+</div>
+
+<div class="card" onclick="location.href='chequeos.html'">
+<h2>Chequeos Preventivos</h2>
+<p>Revisión médica completa para prevenir enfermedades.</p>
+</div>
+
+</section>
+
+<section class="tabla">
+
+<table>
+
+<tr>
+<th>Servicio</th>
+<th>Tiempo de resultado</th>
+<th>Disponibilidad</th>
+</tr>
+
+<tr>
+<td>Examen de sangre</td>
+<td>24 horas</td>
+<td>Lunes a Sábado</td>
+</tr>
+
+<tr>
+<td>Radiografía</td>
+<td>Inmediato</td>
+<td>Lunes a Viernes</td>
+</tr>
+
+<tr>
+<td>Ecografía</td>
+<td>1 hora</td>
+<td>Lunes a Sábado</td>
+</tr>
+
+<tr>
+<td>Laboratorio clínico</td>
+<td>24 - 48 horas</td>
+<td>Lunes a Sábado</td>
+</tr>
+
+</table>
+
+</section>
+
+<a class="volver" href="index.html">Volver al inicio</a>
+
+<footer>
+© 2026 Technopets Veterinaria
+</footer>
+
+</body>
+</html>
+```

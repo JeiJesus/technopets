@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cuidado Especializado - Technopets</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f0fdf4;
+}
+
+/* ENCABEZADO */
+
+header{
+background:#0f766e;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:36px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a");
+height:320px;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:34px;
+font-weight:bold;
+}
+
+/* SERVICIOS */
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0px 6px 15px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h2{
+color:#0f766e;
+margin-bottom:10px;
+}
+
+/* ESPECIALISTAS */
+
+.especialistas{
+padding:40px;
+background:white;
+}
+
+.especialistas h2{
+text-align:center;
+margin-bottom:30px;
+color:#0f766e;
+}
+
+.doctores{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.doc{
+background:#ecfeff;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0px 3px 10px rgba(0,0,0,0.2);
+}
+
+/* FORMULARIO */
+
+.formulario{
+margin:40px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.formulario h2{
+margin-bottom:15px;
+color:#0f766e;
+}
+
+.formulario input, .formulario select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.formulario button{
+padding:12px 20px;
+background:#14b8a6;
+border:none;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.formulario button:hover{
+background:#0f766e;
+}
+
+/* BOTON VOLVER */
+
+.volver{
+display:block;
+width:200px;
+margin:30px auto;
+text-align:center;
+padding:12px;
+background:#0f766e;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.volver:hover{
+background:#134e4a;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Cuidado Especializado</h1>
+<p>Technopets - Atención avanzada para tu mascota</p>
+</header>
+
+<div class="hero">
+Tratamientos y cuidados especializados
+</div>
+
+<section class="servicios">
+
+<div class="card" onclick="location.href='cirugia.html'">
+<h2>Cirugía Veterinaria</h2>
+<p>Procedimientos quirúrgicos seguros realizados por profesionales.</p>
+</div>
+
+<div class="card" onclick="location.href='hospitalizacion.html'">
+<h2>Hospitalización</h2>
+<p>Monitoreo constante para la recuperación de tu mascota.</p>
+</div>
+
+<div class="card" onclick="location.href='rehabilitacion.html'">
+<h2>Rehabilitación</h2>
+<p>Terapias para mejorar la movilidad y recuperación física.</p>
+</div>
+
+<div class="card" onclick="location.href='nutricion.html'">
+<h2>Nutrición Especializada</h2>
+<p>Planes alimenticios diseñados para cada mascota.</p>
+</div>
+
+</section>
+
+<section class="especialistas">
+
+<h2>Nuestros Especialistas</h2>
+
+<div class="doctores">
+
+<div class="doc">
+<h3>Dr. Carlos Méndez</h3>
+<p>Cirujano Veterinario</p>
+</div>
+
+<div class="doc">
+<h3>Dra. Laura Torres</h3>
+<p>Especialista en Nutrición</p>
+</div>
+
+<div class="doc">
+<h3>Dr. Andrés Ruiz</h3>
+<p>Rehabilitación Animal</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="formulario">
+
+<h2>Solicitar Atención Especializada</h2>
+
+<input type="text" placeholder="Nombre del dueño">
+
+<input type="text" placeholder="Nombre de la mascota">
+
+<select>
+<option>Tipo de atención</option>
+<option>Cirugía</option>
+<option>Hospitalización</option>
+<option>Rehabilitación</option>
+<option>Nutrición</option>
+</select>
+
+<input type="tel" placeholder="Teléfono">
+
+<button>Solicitar atención</button>
+
+</section>
+
+<a class="volver" href="index.html">Volver al inicio</a>
+
+<footer>
+© 2026 Technopets Veterinaria
+</footer>
+
+</body>
+</html>

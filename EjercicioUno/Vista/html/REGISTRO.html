@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro - Technopets</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+
+/* IMAGEN NUEVA SIN TEXTO */
+background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1583511655857-d19b40a7a54e");
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* FORMULARIO */
+
+.formulario{
+background:white;
+padding:40px;
+border-radius:12px;
+width:360px;
+text-align:center;
+box-shadow:0px 10px 25px rgba(0,0,0,0.4);
+}
+
+.formulario h2{
+color:#0f766e;
+margin-bottom:10px;
+}
+
+.formulario p{
+margin-bottom:20px;
+color:#555;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#14b8a6;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#0f766e;
+}
+
+a{
+display:block;
+margin-top:15px;
+color:#0f766e;
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="formulario">
+
+<h2>Registro de Usuario</h2>
+<p>Crea tu cuenta en Technopets</p>
+
+<input type="text" placeholder="Nombre completo">
+<input type="email" placeholder="Correo electrónico">
+<input type="text" placeholder="Nombre de usuario">
+<input type="password" placeholder="Contraseña">
+<input type="password" placeholder="Confirmar contraseña">
+
+<button>Registrarse</button>
+
+<a href="index.html">Volver al inicio</a>
+
+</div>
+
+</body>
+</html>
